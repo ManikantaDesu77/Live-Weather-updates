@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Corporate Weather Explorer</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+    <section class="weather-dashboard">
+        
+        <div class="side-panel" id="left-panel">
+            </div>
+
+        <div class="center-panel">
+            <div class="search-box">
+                <input type="text" id="citySearch" placeholder="Search Indian City (e.g. Hyderabad)..." autocomplete="off">
+                <div id="dropdown" class="autocomplete-dropdown"></div>
+            </div>
+
+            <div class="weather-card">
+                <h2 id="cityName">Vijayawada</h2>
+                <p id="stateName">Andhra Pradesh, India</p>
+                
+                <h1 class="temp-val" id="temp">--°</h1>
+                <p class="condition-text" id="condition">Fetching Data...</p>
+
+                <div class="footer-stats">
+                    <div class="stat-box">
+                        <small>Wind Speed</small>
+                        <strong id="wind">-- km/h</strong>
+                    </div>
+                    <div class="stat-box">
+                        <small>Local Time</small>
+                        <strong id="time">--:--</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="side-panel" id="right-panel">
+            </div>
+
+    </section>
+
+    <div class="section-spacer"></div>
+
+    <script src="weather.js"></script>
+</body>
+</html>
